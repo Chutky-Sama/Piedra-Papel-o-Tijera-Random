@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c3twhcj7lm2cj"]
+
+[ext_resource type="Script" uid="uid://dy6p6pi4up4sl" path="res://Ficha.gd" id="1_dcclv"]
+
+[node name="ficha" type="Node2D" unique_id=239354603]
+script = ExtResource("1_dcclv")
+
+[node name="Label" type="Label" parent="." unique_id=889594869]
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 7.0
+horizontal_alignment = 1
+vertical_alignment = 1

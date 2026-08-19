@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c3twhcj7lm2cj"]
+
+[ext_resource type="Script" uid="uid://dy6p6pi4up4sl" path="res://Ficha.gd" id="1_dcclv"]
+[ext_resource type="Texture2D" uid="uid://dn35x61ergag" path="res://piedra.png" id="2_eesfy"]
+[ext_resource type="Texture2D" uid="uid://dp6a8l48tn21n" path="res://papel.png" id="3_1jsyo"]
+[ext_resource type="Texture2D" uid="uid://bjhy5uaf71g3d" path="res://tijer.png" id="4_5vuyx"]
+
+[node name="ficha" type="Node2D" unique_id=239354603]
+script = ExtResource("1_dcclv")
+
+[node name="textura_piedra" type="Sprite2D" parent="." unique_id=1135683671]
+texture = ExtResource("2_eesfy")
+
+[node name="textura_papel" type="Sprite2D" parent="." unique_id=52936135]
+texture = ExtResource("3_1jsyo")
+
+[node name="textura_tijera" type="Sprite2D" parent="." unique_id=945829809]
+texture = ExtResource("4_5vuyx")

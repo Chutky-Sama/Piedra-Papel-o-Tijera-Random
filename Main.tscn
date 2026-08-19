@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cmyxmqdjcmwb3"]
+
+[ext_resource type="Script" uid="uid://bcrh01irmcj7r" path="res://Main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=737926220]
+script = ExtResource("1_ig7tw")
+cantidad_fichas = null
+velocidad_fichas = null
